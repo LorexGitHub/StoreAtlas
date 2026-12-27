@@ -1,6 +1,6 @@
 # Demo data
 
-What the reworked `synthetic/generate.py` produces. Decided in [What data does the demo generate?](https://github.com/LorexGitHub/StoreAtlas/issues/67). Not built yet.
+What the new demo data generator produces. Decided in [What data does the demo generate?](https://github.com/LorexGitHub/StoreAtlas/issues/67). Not built yet.
 
 ## Companies
 
@@ -67,3 +67,13 @@ All 26 weeks of gold totals, dimensions and rejected rows for both companies, co
 ## Known answers
 
 The generator writes a committed answer file from its own clean data, not from the pipeline: expected sales alerts and data gaps, rejected counts, weekly revenue per store, and what each demo import changes. The result set and the answer file describe the state before any demo import. Alert tests and assistant evaluation read it.
+
+## The old data
+
+Decided in [Do the old synthetic and video datasets stay?](https://github.com/LorexGitHub/StoreAtlas/issues/84). None of it stays: `transactions/`, `users_dirty.csv` and the 41-store dataset are all removed.
+
+- **When:** only after the new pipeline is verified on a real Databricks run, together with the old `pulse_*` gold tables. Until then the new generator sits beside `synthetic/generate.py` and the old path keeps working.
+- **Repo:** also delete the users and customers tables, `showcase/export.py`, `pulse/load_next_week.py`, `dashboards/store_atlas.lvdash.json`, the `gold_pipeline_health` view and their tests. The app's dashboard replaces the Databricks one; health figures return when a screen needs them.
+- **Globe page:** `showcase/site/`, its JSON, its JavaScript test and the Pages deploy stay, frozen, until something public replaces it.
+- **Cloud:** delete the old files under `pulse/` in the S3 bucket and the volume, and the old tables. The bucket, the volume and their names stay. The removal issue lists everything to be deleted, and the owner confirms that list before anything runs.
+- **Credit:** the README keeps the credit to Alex The Analyst, reworded to say the project started from that data.

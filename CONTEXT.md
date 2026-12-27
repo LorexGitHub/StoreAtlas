@@ -56,6 +56,14 @@ _Avoid_: Schema, template, config
 One uploaded file and everything that happened to it.
 _Avoid_: Batch, load, upload job
 
+**Withdrawn import**:
+An import that has been undone. It no longer counts in any figure, and versions of receipts that it had replaced count again.
+_Avoid_: Deleted import, rollback
+
+**Reprocessing**:
+Applying the current mapping and stores to an import's original file again. The result takes the place of the earlier one and keeps its upload time.
+_Avoid_: Re-import, rerun, replay
+
 **Rejected row**:
 A row of an imported file that was left out of the figures, kept with the reason.
 _Avoid_: Error, bad record

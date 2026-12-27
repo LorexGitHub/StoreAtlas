@@ -127,7 +127,7 @@ What a store would normally take on the opening days of a given week, judged fro
 _Avoid_: Baseline, forecast, target
 
 **Attention list**:
-The stores that have a sales alert or a data gap in the latest complete week.
+The stores that have a sales alert or a data gap in the latest complete week that has sales data for the organization.
 
 **Sales alert**:
 A store's complete week in which revenue is far below the usual week, or the return rate far above what is usual for the store. A week with a data gap has none.

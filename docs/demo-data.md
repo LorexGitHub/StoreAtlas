@@ -66,7 +66,7 @@ All 26 weeks of gold totals, dimensions and rejected rows for both companies, co
 
 ## Known answers
 
-The generator writes a committed answer file from its own clean data, not from the pipeline: expected sales alerts and data gaps, rejected counts, weekly revenue, sales, average sale value and return rate per store, weekly revenue per category, and what each demo import changes. The result set and the answer file describe the state before any demo import. Alert tests and assistant evaluation read it.
+The generator writes a committed answer file from its own clean data, not from the pipeline: expected sales alerts and data gaps, rejected counts, weekly revenue, sales, average sale value and return rate per store, weekly revenue per category, and what each demo import changes. The result set and the answer file describe the state before any demo import. Alert tests and assistant evaluation read it. It also holds any further expected figure the [assistant evaluation](adr/0006-assistant-log-limits-and-evaluation.md) needs, such as rankings and average sale value.
 
 ## The old data
 

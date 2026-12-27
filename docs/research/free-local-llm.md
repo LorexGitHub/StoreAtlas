@@ -56,10 +56,9 @@ The app container reaches Ollama on the host at [`http://host.docker.internal:11
 Read on 2026-12-27:
 
 - AMD Ryzen 5 5600X, 6 cores and 12 threads
-- 32 GB RAM, of which 5.2 GB was free at the time of the check
+- 32 GB RAM
 - AMD Radeon RX 6700 XT, 12 GB VRAM
-- 146 GB free on C:
-- Windows 10, Docker 29.6.1 (about 15.6 GB given to Docker), Ollama 0.40.22 with several models already downloaded
+- Windows 10, Docker 29.6.1 (about 15.6 GB given to Docker), Ollama 0.40.22
 
 The RX 6700 XT is [not on Ollama's ROCm list for Windows](https://docs.ollama.com/gpu). Ollama used it anyway through Vulkan, with every layer of `qwen3.5:9b` on the card. Its log also says the AMD driver is too old for ROCm.
 
